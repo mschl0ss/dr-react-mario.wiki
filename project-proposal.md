@@ -60,7 +60,9 @@ CSS Grid styles for game board - Chaitanya
 MongoDB/Express backend with Game and nested Player schema - Marc
 
 ### Sunday, July 14
-
+Integrating design and render logic - Rushil, Chaitanya
+Integrating Socket.io - Robert
+Project Proposal, sudo-code game logic, website - Marc
 
 ### Monday, July 15
 

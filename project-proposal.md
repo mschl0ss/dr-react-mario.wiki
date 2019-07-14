@@ -61,7 +61,7 @@ MongoDB/Express backend with Game and nested Player schema - Marc
 
 ### Sunday, July 14
 Integrating design and render logic - Rushil, Chaitanya
-Integrating Socket.io - Robert
+Socket.io: Simultaneous rendering - Robert
 Project Proposal, sudo-code game logic, website - Marc
 
 ### Monday, July 15

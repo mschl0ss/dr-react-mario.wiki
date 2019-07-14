@@ -54,15 +54,15 @@ learn a new technology and implement it in a non-traditional way.
 **Rushil Vig, Robert Hubert, Chaitanya Desai, Marc Schlossberg**
 
 ### Saturday, July 13
-Proof of concept: React box drop - Rushil
-Proof of concept: Socket.io connection - Robert
-CSS Grid styles for game board - Chaitanya
-MongoDB/Express backend with Game and nested Player schema - Marc
+* Proof of concept: React box drop - **Rushil**
+* Proof of concept: Socket.io connection - **Robert**
+* CSS Grid styles for game board - **Chaitanya**
+* MongoDB/Express backend with Game and nested Player schema - **Marc**
 
 ### Sunday, July 14
-Integrating design and render logic - Rushil, Chaitanya
-Socket.io: Simultaneous rendering - Robert
-Project Proposal, sudo-code game logic, website - Marc
+* Integrating design and render logic - **Rushil, Chaitanya**
+* Socket.io: Simultaneous rendering - **Robert**
+* Project Proposal, sudo-code game logic, website - **Marc**
 
 ### Monday, July 15
 

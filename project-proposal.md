@@ -67,7 +67,7 @@ learn a new technology and implement it in a non-traditional way.
 ### Monday, July 15
 * Get server running locally.  Work on render logic. - **Rushil, Chaitanya**
 * Continue working on Socket.io - **Robert**
-* sudo-code game logic, website, backend supplying data needed for render - **Marc**
+* pseudo-code game logic, website, backend supplying data needed for render - **Marc**
 
 
 ### Tuesday, July 16
